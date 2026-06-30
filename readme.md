@@ -6,3 +6,6 @@ module "custom_vpc" {
   private_subnets = ["10.0.1.0/24"]
 }
 
+# terraform-registry-june-test
+# terraform-registry-june-test
+# terraform-registry-june-test
